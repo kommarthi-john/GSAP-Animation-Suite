@@ -1,0 +1,22 @@
+Here’s a high-quality prompt you can use to generate your Hero Section 3D animation / render for ABS 3D PRINTING (E-commerce website) featuring a Bambu Lab 3D Printer 👇
+🔥 MAIN HERO PROMPT (Website Banner / Landing Page)
+Prompt:
+Ultra-realistic 3D render of a modern Bambu Lab 3D printer printing a colorful toy model in real time, cinematic lighting, soft studio background with floating particles, smooth mechanical motion, filament extrusion visible, glowing nozzle effect, premium tech aesthetic, clean white and dark gradient background, website hero section composition, wide angle shot, depth of field, product showcase style, futuristic environment, high detail textures, 8k resolution, photorealistic render, Octane render, Unreal Engine quality, minimal shadows, professional commercial look, space on left side for text and CTA button, ecommerce landing page design style
+🎯 ANIMATED HERO VERSION (For Video / Lottie / 3D Motion)
+Use this if generating video animation:
+Cinematic 3D animation of a Bambu Lab 3D printer operating smoothly, printing a toy figure layer by layer, realistic filament movement, slow camera pan, rotating product showcase, soft neon rim light, studio lighting setup, modern ecommerce hero background, clean UI space for website text overlay, futuristic technology atmosphere, ultra smooth motion, 60fps, high realism, Unreal Engine render, depth of field, volumetric light, premium advertisement style
+🧸 CUSTOMER WORK SHOWCASE (3D View Section)
+For showing customer printed products:
+3D rotating product showcase of custom 3D printed toys and mechanical parts on floating glass platforms, studio lighting, soft shadows, clean ecommerce product display, modern UI background, smooth rotation animation, photoreal textures, premium brand aesthetic, minimal environment, white and dark contrast, high resolution render
+💳 Razorpay Checkout Visual (UI Section Prompt)
+If you want a payment mockup image:
+Modern ecommerce checkout UI with Razorpay payment gateway interface, clean minimal design, dark and white theme, Indian payment options visible, mobile responsive layout, professional fintech style, soft shadows, realistic screen mockup, high resolution
+🚀 BONUS: ABS 3D PRINTING BRAND STYLE PROMPT
+Use this to keep consistency:
+Premium 3D printing brand identity style, industrial modern design, black, white and blue accent colors, tech startup aesthetic, clean layout, futuristic minimal UI, professional commercial website look
+If you want, I can also give you:
+✅ Ready Hero section layout design prompt
+✅ Three.js / Spline / Blender export animation prompt
+✅ Text overlay headline copy for hero page
+✅ Prompt optimized for Midjourney / Leonardo / Runway / Pika / Stable Diffusion
+✅ Mobile responsive hero prompt
