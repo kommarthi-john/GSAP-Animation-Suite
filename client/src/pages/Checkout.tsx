@@ -217,7 +217,7 @@ export default function Checkout() {
                     {item.quantity}x {item.product.name}
                   </span>
                 </div>
-                <span className="font-mono text-gray-400">${(item.product.price * item.quantity / 100).toFixed(2)}</span>
+                <span className="font-mono text-gray-400">RS {(item.product.price * item.quantity / 100).toFixed(2)}</span>
               </div>
             ))}
           </div>
@@ -225,7 +225,7 @@ export default function Checkout() {
           <div className="border-t border-white/10 pt-4 space-y-2">
             <div className="flex justify-between text-white font-bold text-xl">
               <span>Total</span>
-              <span>${(total / 100).toFixed(2)}</span>
+              <span>RS {(total / 100).toFixed(2)}</span>
             </div>
           </div>
         </div>

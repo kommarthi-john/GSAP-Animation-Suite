@@ -54,7 +54,7 @@ export default function Cart() {
                   <div className="flex-1">
                     <h3 className="font-bold text-lg mb-1">{item.product.name}</h3>
                     <div className="text-primary font-mono text-sm">
-                      ${(item.product.price / 100).toFixed(2)}
+                      RS {(item.product.price / 100).toFixed(2)}
                     </div>
                   </div>
 
@@ -80,7 +80,7 @@ export default function Cart() {
               <div className="space-y-4 mb-8">
                 <div className="flex justify-between text-muted-foreground">
                   <span>Subtotal</span>
-                  <span>${(total / 100).toFixed(2)}</span>
+                  <span>RS {(total / 100).toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-muted-foreground">
                   <span>Shipping</span>
@@ -89,7 +89,7 @@ export default function Cart() {
                 <div className="h-px bg-white/10 my-4" />
                 <div className="flex justify-between text-xl font-bold text-white">
                   <span>Total</span>
-                  <span>${(total / 100).toFixed(2)}</span>
+                  <span>RS {(total / 100).toFixed(2)}</span>
                 </div>
               </div>
 

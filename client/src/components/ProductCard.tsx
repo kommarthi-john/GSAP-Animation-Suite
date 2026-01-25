@@ -74,7 +74,7 @@ export function ProductCard({ product }: ProductCardProps) {
           </CardContent>
           <CardFooter className="px-6 pb-6 pt-0 flex justify-between items-center">
             <div className="font-mono text-lg font-medium text-white">
-              ${(product.price / 100).toFixed(2)}
+              RS {(product.price / 100).toFixed(2)}
             </div>
             <div className="text-xs font-mono text-primary border border-primary/20 px-2 py-1 rounded bg-primary/5 uppercase">
               {product.category}

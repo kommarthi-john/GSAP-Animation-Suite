@@ -88,7 +88,7 @@ export default function ProductDetail() {
                 {product.name}
               </h1>
               <div className="text-3xl font-mono text-white">
-                ${(product.price / 100).toFixed(2)}
+                RS {(product.price / 100).toFixed(2)}
               </div>
             </div>
 
