@@ -80,40 +80,29 @@ export class DatabaseStorage implements IStorage {
     const existing = await this.getProducts();
     if (existing.length > 0) return;
 
-    await db.insert(products).values([
-      {
-        name: "Bambu Lab X1-Carbon",
-        description: "The ultimate 3D printer for professionals. AI-powered, high-speed, and multi-color capable.",
-        price: 119900,
-        category: "Printers",
-        image: "/images/hero.png", // Reuse hero for now or use a placeholder
-        features: ["Multi-Color Printing", "AI Failure Detection", "Lidar Assisted Leveling"]
-      },
-      {
-        name: "Bambu Lab P1S",
-        description: "High-performance CoreXY 3D printer. Enclosed chamber for high-temp materials.",
-        price: 69900,
-        category: "Printers",
-        image: "https://placehold.co/600x400/1a1a1a/ffffff?text=P1S", // Placeholder
-        features: ["CoreXY Speed", "Enclosed Chamber", "Direct Drive Extruder"]
-      },
-      {
-        name: "PLA Basic Filament - Black",
-        description: "High quality PLA filament for everyday printing. 1kg Spool.",
-        price: 2499,
-        category: "Filament",
-        image: "https://placehold.co/600x400/1a1a1a/ffffff?text=PLA+Black",
-        features: ["Easy to Print", "Biodegradable", "High Strength"]
-      },
-      {
-        name: "Textured PEI Plate",
-        description: "Double-sided textured PEI powder-coated spring steel sheet.",
-        price: 3500,
-        category: "Accessories",
-        image: "https://placehold.co/600x400/1a1a1a/ffffff?text=PEI+Plate",
-        features: ["Excellent Adhesion", "Easy Removal", "Durable"]
-      }
-    ]);
+    const toys = [
+      "Robot Guardian", "Space Explorer", "Dino Mech", "Crystal Dragon", "Cyber Samurai",
+      "Steampunk Owl", "Astro Pug", "Neon Ninja", "Galaxy Whale", "Iron Beetle",
+      "Void Specter", "Solar Phoenix", "Lunar Hare", "Plasma Golem", "Quantum Cat",
+      "Frost Giant", "Magma Core", "Storm Eagle", "Shadow Stalker", "Light Bringer",
+      "Deep Sea Diver", "Mountain Climber", "Desert Nomad", "Jungle Ranger", "Arctic Scout",
+      "Time Traveler", "Dream Weaver", "Star Gazer", "Cloud Runner", "Flame Dancer",
+      "Wind Walker", "Earth Shaker", "Metal Melter", "Wood Carver", "Water Shaper",
+      "Soul Seeker", "Heart Keeper", "Mind Master", "Life Giver", "Death Dealer",
+      "War Machine", "Peace Maker", "Truth Teller", "Lie Weaver", "Fate Spinner",
+      "Chaos Bringer", "Order Restorer", "Void Walker", "Star Born", "Nova Spark"
+    ];
+
+    const productsToInsert = toys.map((name, i) => ({
+      name: `3D ${name}`,
+      description: `Premium high-detail 3D printed ${name.toLowerCase()} model. Perfect for collectors and enthusiasts.`,
+      price: 1500 + (i * 100), // Ranging from 15.00 to 64.00
+      category: "3D Toys",
+      image: "/images/showcase.png",
+      features: ["High Detail", "Premium Material", "Eco-Friendly"]
+    }));
+
+    await db.insert(products).values(productsToInsert);
   }
 }
 
